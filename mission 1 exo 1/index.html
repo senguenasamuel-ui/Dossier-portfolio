@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     
+<center>
+      <table width="50%" border="0">
+        <tr bgcolor="grey">
+       
+    <h1> <strong> Formulaire d'inscription </strong></h1> </tr>
+    
+
+   
+
+    <form action="submit_form.php" method="post">
+       <tr>
+         <th> <label for="Pseudo">Pseudo*</label> </th>
+     <th> <input type="text" name="Pseudo" required> </th>
+     </tr>
+
+      <tr>
+        <th> <label for="Mot de passe">Mot de passe</label> </th>
+      <th> <input type="password" name="Mot de passe" required> </th>
+      </tr>
+  
+        <tr>
+           <th>  <label for="Prenom">Prenom</label> </th>
+        <th>  <input type="text" name="Prenom" placeholder="Prénom" required> </th>
+        </tr> 
+       
+        <tr>
+          <th> <label for="email">Email</label> </th>
+        <th> <input type="email" name="email" required> </th>
+        </tr>
+         
+        <tr>
+          <th> <label for="Avatar">Avatar</label> </th>
+        <th> <input type="file" name="Avatar"> </th>
+        </tr>
+              
+        <tr>
+          <th> <label for="Pays">Pays</label> </th>
+        <th> <select id="country" name="Pays" required>
+            <option value="Espagne">Espagne</option>
+            <option value="France">France</option>
+            <option value="Allemagne">Allemagne</option>
+            <option value="Portugal">Portugal</option> 
+        </select> </th>
+        </tr>
+
+        <tr>
+          <th> <label for="Question">Question est votre fruits préférés ?</label> </th>
+          <th> <input type="checkbox"  name="fruits" value="Banane">Banane
+          <input type="checkbox" name="fruits" value="pomme">pomme
+          <input type="checkbox" name="fruits" value="kiwi">Kiwi
+        </th> 
+        </tr> 
+         
+        <tr>
+          <th> <label for="Civilité"> Civilité </label> </th>
+        <th> <input type="radio" name="civilité" value="Mme">Homme
+        <input type="radio" name="civilité" value="M">Femme
+        <th> </tr>
+
+
+        <tr>
+       <th> <label for="Ville">Ville</label> </th>
+        <th> <input type="text" name="Ville" required> </th>
+        </tr>
+
+        <tr>
+          <th><label for="code Postal">Code Postal</label> </th>
+          <th><input type="text" name="codepostal"> </th>
+        </tr>
+
+        <tr>
+        <th><label for="adress">Adresse</label> </th>
+        <th><textarea rows="5" cols="50"></textarea> </th>
+        </tr>
+        
+        
+        <tr>
+        <th><label for="date">Date de naissance</label></th>
+        <th><input type="date" name="date"></th>
+        </tr>
+        
+        <tr>
+          <th><label for="jauge">Jauge</label></th>
+          <th><input type="range" name="jauge" min="0" max="100"></th>
+        </tr>
+        
+        <tr>
+          <th> <label for="telephone">Téléphone</label> </th>
+          <th> <input type="tel" name="telephone"> </th>
+        </tr>
+        
+        <tr>
+          <th><label for="recherche">Recherche</label></th>
+          <th><input type="search" name="recherche"></th>
+        </tr>
+        
+        
+         <tr>
+       <th> <label for="url">URL</label> </th>
+       <th> <input type="url" name="url"> </th>
+      </tr>
+        
+        
+        <tr>
+          <th><label for="couleur">Couleur</label></th>
+          <th><input type="color" name="couleur"></th>
+        </tr>
+        
+        <tr> 
+       <th> <button> Valider </button> </th> </tr>
+         
+         
+
+ 
+
+      </form>
+      </table>
+    </center>
+
+        
+    
+</body>
+</html>
